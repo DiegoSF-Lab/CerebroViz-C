@@ -1,0 +1,38 @@
+Package: cerebroVizC
+Title: cerebroViz with a Coronal View: Brain Region Data Mapped to SVG
+        Diagrams
+Version: 1.1.0
+Authors@R: c(
+    person("Diego", "TODO-surname", role = c("aut", "cre"), email = "TODO@example.org",
+           comment = "coronal view and maintenance of the cerebroViz+C fork"),
+    person("Ethan", "Bahl", role = "aut", email = "ethan-bahl@uiowa.edu",
+           comment = "original cerebroViz author"),
+    person("Tanner", "Koomar", role = "aut", comment = "original cerebroViz author"),
+    person("Jacob J.", "Michaelson", role = "aut", comment = "original cerebroViz author"),
+    person("Leo", "Brueggeman", role = "ctb", comment = "contributor to original cerebroViz"))
+Description: An incremental extension of 'cerebroViz' (Bahl, Koomar and Michaelson,
+    2017, <doi:10.1093/bioinformatics/btw726>), a data mapping tool for visualizing
+    spatiotemporal data in the brain. The user inputs a matrix of data and the tool
+    outputs SVG diagrams with color mapping reflective of the input data. This
+    version adds a coronal section diagram, a 'views' argument to choose diagrams,
+    and fixes for current versions of R. All original functionality and the 30
+    supported brain regions (BrainSpan, GTEx, Roadmap Epigenomics) are kept, and
+    globus pallidus, subthalamic nucleus and insula are added.
+URL: https://github.com/ethanbahl/cerebroViz
+Depends: R (>= 3.5.0), XML (>= 3.98.1.4)
+Imports: grDevices, stats
+License: GPL (>= 3) | file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 5.0.1
+Suggests: knitr, rmarkdown
+VignetteBuilder: knitr
+NeedsCompilation: no
+Packaged: 2026-11-27 15:25:38 UTC; root
+Author: Diego TODO-surname [aut, cre] (coronal view and maintenance of the
+    cerebroViz+C fork),
+  Ethan Bahl [aut] (original cerebroViz author),
+  Tanner Koomar [aut] (original cerebroViz author),
+  Jacob J. Michaelson [aut] (original cerebroViz author),
+  Leo Brueggeman [ctb] (contributor to original cerebroViz)
+Maintainer: Diego TODO-surname <TODO@example.org>

@@ -1,0 +1,18 @@
+citHeader("If you use cerebroViz+C, please cite the original cerebroViz paper:")
+
+bibentry(
+  bibtype  = "Article",
+  title    = "cerebroViz: an R package for anatomical visualization of spatiotemporal brain data",
+  author   = c(person("Ethan", "Bahl"), person("Tanner", "Koomar"), person("Jacob J.", "Michaelson")),
+  journal  = "Bioinformatics",
+  year     = "2017",
+  volume   = "33",
+  number   = "5",
+  pages    = "762--763",
+  doi      = "10.1093/bioinformatics/btw726",
+  textVersion = paste("Bahl E, Koomar T, Michaelson JJ (2017).",
+                      "cerebroViz: an R package for anatomical visualization of spatiotemporal brain data.",
+                      "Bioinformatics 33(5):762-763. doi:10.1093/bioinformatics/btw726")
+)
+
+citFooter("The coronal view was added in cerebroViz+C, a fork of https://github.com/ethanbahl/cerebroViz.")
