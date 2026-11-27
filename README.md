@@ -119,4 +119,4 @@ The git history of the original repository is preserved in this repository.
 ## Authors
 
 - Original cerebroViz: Ethan Bahl, Tanner Koomar, Jacob J. Michaelson; contributions from Leo Brueggeman.
-- cerebroViz+C additions: Diego.
+- cerebroViz+C additions: Diego Sepulveda-Falla withe the assistance of Claude AI.
